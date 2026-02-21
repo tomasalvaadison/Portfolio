@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tomas Alva Adison — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="follower"></div>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#skills" onclick="closeMenu()">Skills</a>
+    <a href="#experience" onclick="closeMenu()">Experience</a>
+    <a href="#education" onclick="closeMenu()">Education</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">TAA.dev</div>
+    <ul class="nav-links">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-label">Available for work</div>
+      <h1 class="hero-name">
+        Tomas Alva<br>
+        <span>Adison</span>
+      </h1>
+      <p class="hero-role">Informatics Student &amp; <em>Web Developer</em></p>
+      <p class="hero-desc">
+        Saya memiliki minat dan kemampuan di bidang pengembangan web dan analisis data.
+        Teliti, analitis, dan cepat beradaptasi dengan teknologi baru.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+        <a href="#experience" class="btn btn-ghost">Lihat Pengalaman</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="photo-container">
+        <div class="photo-frame">
+          <!-- Ganti pp.jpeg dengan nama file foto kamu -->
+          <img src="pp.jpeg" alt="Tomas Alva Adison" class="profile-photo"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="photo-initials" style="display:none;"></div>
+        </div>
+        <div class="photo-decoration"></div>
+        <div class="photo-decoration2"></div>
+        <div class="status-badge">
+          <div class="status-dot"></div>
+          Open to opportunities
+        </div>
+        <div class="floating-card">
+          <strong>2+</strong>
+          Years Experience
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label reveal">Keahlian</div>
+    <h2 class="section-title reveal">Tech Stack &<br>Kemampuan</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">Web Design & Development</div>
+        <div class="skill-desc">Membangun website responsif menggunakan HTML, CSS, JavaScript, dan framework modern.</div>
+        <div class="skill-tag">FRONTEND</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">📱</div>
+        <div class="skill-name">Mobile Development</div>
+        <div class="skill-desc">Pengembangan aplikasi mobile dengan UI/UX yang baik dan performa optimal di berbagai device.</div>
+        <div class="skill-tag">MOBILE</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🗂️</div>
+        <div class="skill-name">Microsoft Office Suite</div>
+        <div class="skill-desc">Produktivitas tinggi dengan Word, Excel, dan PowerPoint untuk dokumentasi dan presentasi profesional.</div>
+        <div class="skill-tag">PRODUCTIVITY</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">📊</div>
+        <div class="skill-name">Data Science & Analytics</div>
+        <div class="skill-desc">Preprocessing, eksplorasi data (EDA), visualisasi data, dan pengembangan model machine learning.</div>
+        <div class="skill-tag">DATA SCIENCE</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🤖</div>
+        <div class="skill-name">Machine Learning</div>
+        <div class="skill-desc">Mengembangkan dan mengevaluasi model ML untuk mendukung pengambilan keputusan berbasis data.</div>
+        <div class="skill-tag">ML / AI</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🖧</div>
+        <div class="skill-name">Computer Networking</div>
+        <div class="skill-desc">Dasar-dasar jaringan komputer yang kuat dari latar belakang pendidikan Teknik Komputer Jaringan.</div>
+        <div class="skill-tag">NETWORKING</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label reveal">Karier</div>
+    <h2 class="section-title reveal">Pengalaman<br>Kerja</h2>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-year">2025</div>
+          <div class="exp-company">DIGITALENT<br>(BPPTIK)</div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-badge">● Junior Web Developer</div>
+          <div class="exp-role">Junior Web Developer</div>
+          <ul class="exp-points">
+            <li>Mengembangkan website responsif menggunakan HTML, CSS, JavaScript, dan framework dasar.</li>
+            <li>Berkolaborasi dengan tim untuk membangun antarmuka pengguna yang modern dan optimal.</li>
+            <li>Menerapkan prinsip web development terbaik untuk memastikan performa dan aksesibilitas.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-year">2017 – 2019</div>
+          <div class="exp-company">DIGITALENT<br>(BPPTIK)</div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-badge" style="background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.3);color:#a78bfa;">● Data Science</div>
+          <div class="exp-role">Ilmuwan Data Madya Junior / Associate Data Scientist</div>
+          <ul class="exp-points">
+            <li>Melakukan data preprocessing, eksplorasi data (EDA), dan visualisasi data secara komprehensif.</li>
+            <li>Mengembangkan serta mengevaluasi model machine learning untuk mendukung pengambilan keputusan berbasis data.</li>
+            <li>Menghasilkan insight yang actionable dari dataset yang kompleks.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label reveal">Akademik</div>
+    <h2 class="section-title reveal">Riwayat<br>Pendidikan</h2>
+    <div class="edu-grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-period">2020 — 2023</div>
+        <div class="edu-school">SMK Negeri 1 Rawajitu Selatan</div>
+        <div class="edu-major">Teknik Komputer Jaringan</div>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-period">2023 — SEKARANG</div>
+        <div class="edu-school">Universitas Teknokrat Indonesia</div>
+        <div class="edu-major">S1 Informatika</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-content">
+      <div class="section-label reveal" style="justify-content:center;">Kontak</div>
+      <h2 class="section-title reveal" style="font-size:clamp(2rem,5vw,4rem);">Let's Work<br>Together.</h2>
+      <p class="reveal" style="color:var(--muted);font-size:0.95rem;line-height:1.75;max-width:450px;margin:0 auto;">
+        Tertarik untuk berkolaborasi atau punya project menarik seperti website profil perusahaan, katalog, dan lain-lain?
+        Jangan ragu untuk menghubungi saya!
+      </p>
+      <a href="mailto:alvakun414@gmail.com" class="contact-email reveal">alvakun414@gmail.com</a>
+      <div class="reveal">
+        <a href="mailto:alvakun414@gmail.com" class="btn btn-primary">Kirim Pesan</a>
+      </div>
+      <div class="contact-info-row reveal">
+        <div class="contact-info-item">
+          <span>📍</span> Langkapura, Bandar Lampung
+        </div>
+      </div>
+      <div class="contact-social reveal">
+        <a href="https://www.instagram.com/thhmm.zz?igsh=YjN2MXJmdGpoc3Br"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          @thhmm.zz
+        </a>
+        <a href="https://wa.me/6282179815801"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-btn whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+          </svg>
+          082179815801
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>© 2025 Tomas Alva Adison. All rights reserved.</div>
+    <div>Built with ♥ — Informatics, Universitas Teknokrat Indonesia</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
